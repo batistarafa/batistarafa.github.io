@@ -60,3 +60,9 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   .hero-bio{max-width:none}
   .hero-portrait{width:min(100%,340px);justify-self:center;margin:3px 0 0}
 }
+
+/* Temporary portrait-free hero layout. Remove no-portrait class when restoring the photo. */
+.hero-layout.no-portrait{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"name bio";gap:5%;align-items:end}
+.hero-layout.no-portrait h1{font-size:clamp(76px,11.5vw,180px)}
+@media(max-width:1000px){.hero-layout.no-portrait h1{font-size:clamp(64px,10.5vw,128px)}}
+@media(max-width:650px){.hero-layout.no-portrait{grid-template-columns:1fr;grid-template-areas:"name" "bio";gap:28px;align-items:start}.hero-layout.no-portrait h1{font-size:clamp(68px,19vw,128px)}}
